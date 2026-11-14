@@ -973,45 +973,18 @@
     </div>
   </div>
 
-<div class="product-card" data-category="buzos">
-      <div class="product-img" style="background: #b5b8b6;">
-    
-    <img src="imageshilados/buzociervoterracota.jpeg" alt="Buzo Ciervo" style="
-      width: 75%;
-      height: auto;
-      object-fit: contain;
-    ">
+  <div class="product-card" data-category="buzos" onclick="openGallery('buzoscelta')">
+  <div class="product-img" style="background: #b5b8b6; cursor:pointer; position:relative;">
+    <img src="imageshilados/buzociervoterracota.jpeg" alt="Buzos Celta" style="width:75%;height:auto;object-fit:contain;">
+    <div style="position:absolute;bottom:0.75rem;right:0.75rem;background:rgba(61,43,31,0.6);color:#fff;font-size:0.7rem;padding:0.3rem 0.6rem;letter-spacing:0.08em;">VER MODELOS →</div>
   </div>
-
   <div class="product-info">
-    <p class="product-name">Buzo Ciervo</p>
-    <p class="product-artisan">Terracota</p>
+    <p class="product-name">Buzos Celta</p>
+    <p class="product-artisan">Modelos Ciervo y Cardo · Lana bordada</p>
     <p class="product-price">$5.300 UYU</p>
-    <p style="font-size:0.8rem; color:#7A8C6E; margin-top:0.4rem;">
-      Transferencia: $4.800 UYU
-    </p>
-    </div>
+    <p style="font-size:0.8rem;color:#7A8C6E;margin-top:0.4rem;">Transferencia: $4.800 UYU</p>
   </div>
-
-  <div class="product-card" data-category="buzos">
-      <div class="product-img" style="background: #b5b8b6;">
-    
-    <img src="imageshilados/buzociervoverde.jpeg" alt="Buzo Ciervo" style="
-      width: 75%;
-      height: auto;
-      object-fit: contain;
-    ">
-  </div>
-
-  <div class="product-info">
-    <p class="product-name">Buzo Ciervo</p>
-    <p class="product-artisan">Verde</p>
-    <p class="product-price">$5.300 UYU</p>
-    <p style="font-size:0.8rem; color:#7A8C6E; margin-top:0.4rem;">
-      Transferencia: $4.800 UYU
-    </p>
-    </div>
-  </div>
+</div>
 
 <div class="product-card" data-category="buzos">
       <div class="product-img" style="background: #b5b8b6;">
@@ -1371,6 +1344,19 @@
       <p class="product-artisan">Varios colores disponibles</p>
       <p class="product-price">$6.100 UYU</p>
       <p style="font-size:0.8rem;color:#7A8C6E;margin-top:0.4rem;">Transferencia: $5.500 UYU</p>
+    </div>
+  </div>
+
+  <div class="product-card" data-category="camperas" onclick="openGallery('camperanordica')">
+    <div class="product-img" style="background: #b3bba1; cursor:pointer; position:relative;">
+      <img src="imageshilados/camperanordicachocolate.jpeg" alt="Campera Nórdica" style="width:75%;height:auto;object-fit:contain;">
+      <div style="position:absolute;bottom:0.75rem;right:0.75rem;background:rgba(61,43,31,0.6);color:#fff;font-size:0.7rem;padding:0.3rem 0.6rem;letter-spacing:0.08em;">VER MODELOS →</div>
+    </div>
+    <div class="product-info">
+      <p class="product-name">Campera Nórdica</p>
+      <p class="product-artisan">Chocolate, Roja y Azul</p>
+      <p class="product-price">$6.000 UYU</p>
+      <p style="font-size:0.8rem;color:#7A8C6E;margin-top:0.4rem;">Transferencia: $5.400 UYU</p>
     </div>
   </div>
 
@@ -1762,6 +1748,15 @@ const galerías = {
     ]
   },
 
+   camperanordica: {
+    titulo: 'Campera Nórdica',
+    fotos: [
+      { src: 'imageshilados/camperanordicachocolate.jpeg', caption: 'Chocolate' },
+      { src: 'imageshilados/camperanordicaroja.jpeg',      caption: 'Roja' },
+      { src: 'imageshilados/camperanordicaazul.jpeg',      caption: 'Azul' },
+    ]
+  },
+
   chaquetarural: {
     titulo: 'Chaqueta Rural',
     fotos: [
@@ -1769,6 +1764,16 @@ const galerías = {
       { src: 'imageshilados/chaquetaruralchoco1.jpeg',      caption: 'Chocolate' },
       { src: 'imageshilados/chaquetaruralgris1.jpeg', caption: 'Gris' },
       { src: 'imageshilados/chaquetaruralgris2.jpeg', caption: 'Gris' },
+    ]
+  },
+
+  buzosbordados: {
+    titulo: 'Buzos Celta',
+    fotos: [
+      { src: 'imageshilados/buzociervoterracota.jpeg', caption: 'Ciervo · Terracota' },
+      { src: 'imageshilados/buzociervoverde.jpeg',     caption: 'Ciervo · Verde' },
+      { src: 'imageshilados/buzocardobeige.jpeg',           caption: 'Cardo · Beige' },
+      { src: 'imageshilados/buzocardocrudo.jpeg',           caption: 'Cardo · Crudo' },
     ]
   },
 
@@ -2002,6 +2007,7 @@ lanatenidamedio:{
       { src: "imageshilados/ruanaruecachocolate.jpeg",      caption: 'Chocolate' },
       { src: "imageshilados/ruanaruecanegra.jpeg",      caption: 'Negra' },
     ]
+    },
 
   triangulardoble: {
     titulo: 'Ruana Triangular Doble',
