@@ -671,6 +671,19 @@
   </div>
 </div>
 
+<div class="product-card" data-category="sacos" onclick="openGallery('saconativo')">
+  <div class="product-img" style="background: #CBB8A0; cursor:pointer; position:relative;">
+    <img src="imageshilados/saconativo1.jpeg" alt="Saco Nativo" style="width:75%;height:auto;object-fit:contain;">
+    <div style="position:absolute;bottom:0.75rem;right:0.75rem;background:rgba(61,43,31,0.6);color:#fff;font-size:0.7rem;padding:0.3rem 0.6rem;letter-spacing:0.08em;">VER MODELOS →</div>
+  </div>
+  <div class="product-info">
+    <p class="product-name">Saco Nativo</p>
+    <p class="product-artisan">Varios colores disponibles</p>
+    <p class="product-price">$8.000 UYU</p>
+    <p style="font-size:0.8rem;color:#7A8C6E;margin-top:0.4rem;">Transferencia: $7.200 UYU</p>
+  </div>
+</div>
+
 <div class="product-card" data-category="buzos" onclick="openGallery('buzosnowflake')">
   <div class="product-img" style="background: #D8DCCF; cursor:pointer; position:relative;">
     <img src="imageshilados/buzosnowflakeverde.jpeg" alt="Buzo Snowflake" style="width:75%;height:auto;object-fit:contain;">
@@ -709,7 +722,6 @@
     <p style="font-size:0.8rem;color:#7A8C6E;margin-top:0.4rem;">Transferencia: $4.500 UYU</p>
   </div>
 </div>
-
 
   <div class="product-card" data-category="buzos" onclick="openGallery('buzoscelta')">
   <div class="product-img" style="background: #b5b8b6; cursor:pointer; position:relative;">
@@ -926,6 +938,19 @@
     </div>
   </div>
 
+  <div class="product-card" data-category="chales" onclick="openGallery('chaltriangularcrochet')">
+  <div class="product-img" style="background: #C8C0B0; cursor:pointer; position:relative;">
+    <img src="imageshilados/chaltriangulardoblecrochetcrudo.jpeg" alt="Chal Triangular Doble Crochet" style="width:75%;height:auto;object-fit:contain;">
+    <div style="position:absolute;bottom:0.75rem;right:0.75rem;background:rgba(61,43,31,0.6);color:#fff;font-size:0.7rem;padding:0.3rem 0.6rem;letter-spacing:0.08em;">VER MODELOS →</div>
+  </div>
+  <div class="product-info">
+    <p class="product-name">Chal Triangular Doble Crochet</p>
+    <p class="product-artisan">Varios colores disponibles</p>
+    <p class="product-price">$X.XXX UYU</p>
+    <p style="font-size:0.8rem;color:#7A8C6E;margin-top:0.4rem;">Transferencia: $X.XXX UYU</p>
+  </div>
+</div>
+
   <div class="product-card" data-category="chales" onclick="openGallery('chalbordado')">
     <div class="product-img" style="background: #B8C4B0; cursor:pointer; position:relative;">
       <img src="imageshilados/chalbordado.jpeg" alt="Chal Bordado" style="width:75%;height:auto;object-fit:contain;">
@@ -965,6 +990,18 @@
     </div>
   </div>
 
+  <div class="product-card" data-category="camperas">
+  <div class="product-img" style="background: #C2A882;">
+    <img src="imageshilados/chaquetavalentina.jpeg" alt="Chaqueta Valentina" style="width:75%;height:auto;object-fit:contain;">
+  </div>
+  <div class="product-info">
+    <p class="product-name">Chaqueta Valentina</p>
+    <p class="product-artisan">COLOR</p>
+    <p class="product-price">$X.XXX UYU</p>
+    <p style="font-size:0.8rem;color:#7A8C6E;margin-top:0.4rem;">Transferencia: $X.XXX UYU</p>
+  </div>
+</div>
+
   <div class="product-card" data-category="camperas" onclick="openGallery('camperanordica')">
     <div class="product-img" style="background: #b3bba1; cursor:pointer; position:relative;">
       <img src="imageshilados/camperanordicachocolate.jpeg" alt="Campera Nórdica" style="width:75%;height:auto;object-fit:contain;">
@@ -972,7 +1009,7 @@
     </div>
     <div class="product-info">
       <p class="product-name">Campera Nórdica</p>
-      <p class="product-artisan">Chocolate, Roja y Azul</p>
+      <p class="product-artisan">Chocolate, Roja, Azul y Verde</p>
       <p class="product-price">$6.000 UYU</p>
       <p style="font-size:0.8rem;color:#7A8C6E;margin-top:0.4rem;">Transferencia: $5.400 UYU</p>
     </div>
@@ -1372,6 +1409,7 @@ const galerías = {
       { src: 'imageshilados/camperanordicachocolate.jpeg', caption: 'Chocolate' },
       { src: 'imageshilados/camperanordicaroja.jpeg',      caption: 'Roja' },
       { src: 'imageshilados/camperanordicaazul.jpeg',      caption: 'Azul' },
+      { src: 'imageshilados/camperanordicaverde4.jpeg', caption: 'Verde' },
     ]
   },
 
@@ -1424,6 +1462,14 @@ const galerías = {
       { src: 'imageshilados/Dinamarcaazulconbordeauxoscuro.jpeg', caption: 'Azul y Bordeaux oscuro' },
       { src: 'imageshilados/DinamarcaRojochocolate.jpeg',         caption: 'Rojo y Chocolate' },
       { src: 'imageshilados/dinamarcaazulbordeauxclaro.jpeg',     caption: 'Azul y Bordeaux Claro' },
+    ]
+  },
+
+    saconativo: {
+    titulo: 'Saco Nativo',
+    fotos: [
+      { src: 'imageshilados/saconativo1.jpeg', caption: 'Modelo 1' },
+      { src: 'imageshilados/saconativo2.jpeg', caption: 'Modelo 2' },
     ]
   },
 
@@ -1685,6 +1731,16 @@ lanatenidamedio:{
       { src: "imageshilados/ruanaruecanegra.jpeg",      caption: 'Negra' },
     ]
     },
+
+    chaltriangularcrochet: {
+    titulo: 'Chal Triangular Doble Crochet',
+    fotos: [
+      { src: 'imageshilados/chaltriangulardoblecrochetcrudo.jpeg',     caption: 'Crudo' },
+      { src: 'imageshilados/chaltriangulardoblecrochetmarron.jpeg',    caption: 'Marrón' },
+      { src: 'imageshilados/chaltriangulardoblecrochetnegro.jpeg',     caption: 'Negro' },
+      { src: 'imageshilados/chaltriangulardoblecrochetrosaviejo.jpeg', caption: 'Rosa Viejo' },
+    ]
+  },
 
   triangulardoble: {
     titulo: 'Ruana Triangular Doble',
